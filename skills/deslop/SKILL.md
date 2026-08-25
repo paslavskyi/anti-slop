@@ -64,6 +64,7 @@ get smaller or stay equal in lines. Never add an abstraction while deslopping.
 - `any`, `as unknown as`, `@ts-ignore`, `# type: ignore`, `interface{}` in the diff.
 - Comment that repeats the next line, a change-log comment, "robust/enhanced/comprehensive".
 
-**When a Tier C structural fix is accepted:** find the root cause before
-restructuring — never patch the symptom site. If a root-cause-analysis skill is
-available (e.g. drilling-design-problems, systematic-debugging), use it.
+**REQUIRED when a Tier C structural fix is accepted:** use the sibling
+drilling-design-problems skill (root cause, not symptom patch) before
+restructuring. If the fix turns into a runtime bug hunt and you also have a
+debugging skill (e.g. superpowers:systematic-debugging), use that for the hunt.

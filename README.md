@@ -56,6 +56,19 @@ names the concrete abstraction for each finding.
 
 Read-only: it produces a report, never edits code.
 
+### `drilling-design-problems` — responder-side root-cause discipline
+
+When a bug report or review finding arrives, never solve it as stated: restate
+concrete + abstract, drill "why" 3–5 levels to a real constraint, name the
+pattern (silent fallback, contract drift, atomicity boundary…), survey what the
+codebase already has, question premises, walk the time dimension, then fix by
+**elimination > delegation > construction**. This is the antidote to the core
+slop move — the symptom patch (`--force` flags, "best-effort" fallbacks, TODO
+comments) that documents a bug instead of fixing it.
+
+Pairs well with the superpowers plugin: use its systematic-debugging skill when
+a finding turns into an actual runtime bug hunt.
+
 ## Requirements
 
 - **Node.js ≥ 18** on PATH — used by the Stop hook and the `domain-review` ledger

@@ -1,12 +1,18 @@
 {
   "name": "anti-slop",
-  "version": "1.0.0",
-  "description": "Minimize AI-generated code slop: writer-side cleanup skill (deslop) with an automatic Stop-hook nudge, and a reviewer-side domain-level review skill (domain-review) with cached findings and a tracker adapter.",
+  "version": "1.1.0",
+  "description": "Minimize AI-generated code slop: writer-side cleanup skill (deslop) with an automatic Stop-hook nudge, reviewer-side domain-level review skill (domain-review) with cached findings and a tracker adapter, and responder-side root-cause discipline (drilling-design-problems).",
   "author": {
     "name": "Andrii Paslavskyi",
     "email": "a.paslavsky@gmail.com"
   },
   "homepage": "https://github.com/paslavskyi/anti-slop",
   "license": "MIT",
-  "keywords": ["code-quality", "ai-slop", "review", "refactoring", "tech-debt"]
+  "keywords": [
+    "code-quality",
+    "ai-slop",
+    "review",
+    "refactoring",
+    "tech-debt"
+  ]
 }

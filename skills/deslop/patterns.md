@@ -27,7 +27,7 @@ You're Not Reading" (2026-04), Sentry `deslop`, oh-my-claudecode `ai-slop-cleane
 | B2 | Inconsistent result shapes | One function returns `null`, `false`, `undefined`, `{ok}` for different failures | One result type (discriminated union / exception), used consistently. |
 | B3 | Swallowed errors | `catch { log; return undefined }` on a path the caller can't recover | Rethrow or propagate a typed error. |
 | B4 | Honor-system gates | Security/behavior gated on env var, identifier name, or comment ("internal only") with no enforcement | Enforce at the boundary / remove the gate; flag to user. |
-| B5 | Symptom patch | Fix adds a flag/guard/special-case at the symptom site instead of the cause | Trace and fix the root cause (use a root-cause-analysis skill if available). |
+| B5 | Symptom patch | Fix adds a flag/guard/special-case at the symptom site instead of the cause | Apply the sibling drilling-design-problems skill. |
 
 ## Tier C — propose, user decides (structural erosion)
 
