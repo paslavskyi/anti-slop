@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "anti-slop-marketplace",
+  "description": "Marketplace for anti-slop — skills and hooks that minimize AI-generated code slop",
+  "owner": {
+    "name": "Andrii Paslavskyi",
+    "email": "a.paslavsky@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "anti-slop",
+      "description": "Writer-side deslop skill with automatic Stop-hook nudge + reviewer-side domain-review skill with cached findings and tracker adapter.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Andrii Paslavskyi",
+        "email": "a.paslavsky@gmail.com"
+      }
+    }
+  ]
+}
